@@ -62,7 +62,7 @@ const Navbar = () => {
             <div className="flex items-center gap-4">
               <motion.button
                 className="hidden md:block bg-green-700 text-white rounded-full px-5 py-2 text-sm font-medium shadow-[0_4px_14px_rgba(45,122,90,0.3)]"
-                whileHover={{ scale: 1.03, shadow: '0 6px 20px rgba(45, 122, 90, 0.4)' }}
+                whileHover={{ scale: 1.03, boxShadow: '0 6px 20px rgba(45, 122, 90, 0.4)' }}
                 transition={{ type: 'spring', stiffness: 400, damping: 10 }}
               >
                 Join the Waitlist
